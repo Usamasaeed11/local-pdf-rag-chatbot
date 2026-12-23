@@ -1,0 +1,8 @@
+# Tested with Python 3.12. Versions are pinned so a fresh install behaves the same as the tested one.
+streamlit==1.68.0
+chromadb==1.5.9
+langchain-core==0.3.86
+langchain-text-splitters==0.3.11
+langchain-ollama==0.3.10
+pypdf==6.21.4
+python-dotenv==1.2.4

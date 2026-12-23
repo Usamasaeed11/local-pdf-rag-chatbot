@@ -1,0 +1,24 @@
+# Private settings and environments
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated data: search index, status database, chat history, logs
+chroma_db/
+data/
+logs/
+
+# Your own PDFs stay private. Only the demo document is shared.
+documents/*
+!documents/Introduction-to-AI-Demo.pdf
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
